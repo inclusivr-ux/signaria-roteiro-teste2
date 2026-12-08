@@ -5,8 +5,8 @@ Protótipo jogável do Signária, da InclusiVR. Na cidade de Signária, a Maga A
 **Abrir:** https://inclusivr-ux.github.io/signaria-roteiro-teste2/
 
 - Funciona melhor no Chrome ou no Edge, no computador ou no Android.
-- Depois da página inicial vem a versão oficial, com os 6 módulos, 32 unidades e 441 lições do roadmap curricular. Nela a Maga Aia é uma imagem e a câmera é um quadrado de teste, só para avaliar a interface.
-- A lição é limpa: fundo branco, com só o ✕, a barra de progresso, o XP e a energia no topo. No celular a Maga Aia ocupa quase toda a tela.
+- Depois da página inicial vem a versão oficial, no estilo do Duolingo, com os 6 módulos, 32 unidades e 441 lições do roadmap curricular: barra lateral (Trilha, Explorar, Biblioteca, Diário, Perfil), faixa da unidade com a missão, bolinhas das lições e, em cima, dias seguidos, cristais, XP e energia. Nela a Maga Aia é uma imagem e a câmera é um quadrado de teste, só para avaliar a interface.
+- A lição é limpa: fundo branco, com só o ✕, a barra de progresso, o XP, os cristais e a energia no topo. No celular a Maga Aia ocupa quase toda a tela.
 - No computador, o botão **← Versão anterior (V0.3)**, no canto superior esquerdo, abre a versão com a Aia 3D e a câmera de verdade.
 - O site não tem vídeos de pessoas.
 - É uma demonstração. Os sinais são provisórios e serão trocados por gravações revisadas.
